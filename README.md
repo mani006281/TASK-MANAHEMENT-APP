@@ -1,4 +1,8 @@
-# Task Management Application
+# Task Management Application  
+
+🔗 **Live Demo:** [https://task-manahement-app.onrender.com](https://task-manahement-app.onrender.com)
+
+*(Note: hosted on Render's free tier — the app may take 30-60 seconds to load if it's been inactive.)*
 
 A full-stack task management web app that lets users register, log in, and manage their personal tasks through a secure REST API.
 
